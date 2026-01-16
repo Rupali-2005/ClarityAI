@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+.env
+
+_pychache_/
+*._pychache_
+.DS_Store
+.env

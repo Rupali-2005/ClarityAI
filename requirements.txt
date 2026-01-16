@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+azure-ai-textanalytics
+azure-core
+requests
