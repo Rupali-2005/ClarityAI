@@ -1,6 +1,7 @@
 streamlit
 pandas
 plotly
+azure-ai-translation-text
 azure-ai-textanalytics
 azure-core
 requests
