@@ -1,5 +1,6 @@
 # 🌙 ClarityAI — Foundational MVP for AI-Guided Career Clarity
 
+[Link to Streamlit](https://clarityai-nqkaxlcpjsw2dff88pjbee.streamlit.app/)  
 ClarityAI is a **foundational MVP** designed to explore how AI-first systems can support students and early-career professionals during moments of uncertainty, confusion, and transition.
 
 Rather than functioning as a fully autonomous AI advisor, this project focuses on **product vision, system design, and ethical AI framing**, demonstrating how multiple Microsoft AI services can be orchestrated into a calm, mentor-style experience.
